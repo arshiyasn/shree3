@@ -1,12 +1,12 @@
 /* ====== EDIT ME ====== */
 const CONFIG={
- name:"My Love", password:"2006", hint:"Hint: our special date",
+ name:"Shreeee🥰", password:"2006", hint:"Hint: It's the year you were born",
  birthday:"", // e.g. "2027-05-14" to show a countdown; leave empty for a greeting
- balloons:["You make every day brighter 🌞","Your smile is my favourite view 😊","I'm so lucky to have you 🍀","Here's to many more birthdays together 🥂"],
- wish:"May all your dreams come true, my love 💖",
- bubbles:["I love you","Forever & always","You are my home","My favourite person","Happy Birthday!","You + me 💞"],
- letter:"Happy Birthday! Every day with you feels like a gift. Thank you for your laughter, your kindness and your love. I hope this year brings you everything your heart desires. I love you more than words can say.",
- memories:[["memory1.jpg","Our first day"],["memory2.jpg","Laughing together"],["memory3.jpg","Favourite trip"],["memory4.jpg","Sweet moments"],["memory5.jpg","Just us"],["memory6.jpg","Forever"]]
+ balloons:["Make your every day brighter 🌞","Always stay strong 😊","Be happy with the people you have, instead of overthinking for others 🍀","Here's to many more birthdays together 🥂"],
+ wish:"May all your dreams come true, Shreee 💖",
+ bubbles:["Love uu shree","Be happy","Stay strong","Dont overthink","Happy Birthday!","enjoy your day shree💞"],
+ letter:"Happy Birthday shreeee🥰🎊🎉! I hope this year brings you joy happiness and people who truly value you.Don't overthink about those who don't care;never let anyone make you question your worth. You are amazing and deserve the best. I hope you have a wonderful day filled with love and laughter. Enjoy your special day to the fullest! 💖🎂, keep choosing happiness and positivity, and remember that you are loved and appreciated. Happy Birthday once again! 🎉🎁",
+ memories:[["memory1.jpg"],["memory2.jpg"],["memory3.jpg"],["memory4.jpg"],["memory5.jpg"],["memory6.jpg"]]
 };
 /* ====================== */
 const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
